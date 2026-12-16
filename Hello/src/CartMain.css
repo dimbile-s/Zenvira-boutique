@@ -1,0 +1,397 @@
+/* Main */
+.zen-shop {
+  font-family: Arial, sans-serif;
+  background-color: #fffafa;
+  color: #333;
+}
+
+/* Navbar */
+.zen-navbar {
+  background-color: #713c50;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.zen-brand {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.zen-nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.zen-nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.zen-nav-links a:hover {
+  color: #f3cbd8;
+}
+
+/* Products Section */
+.zen-products-section {
+  padding: 50px 6%;
+  scroll-margin-top: 20px;
+}
+
+.zen-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.zen-small-heading {
+  color: #a36b7f;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.zen-heading h1 {
+  color: #713c50;
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.zen-heading p {
+  color: #666;
+}
+
+/* Search */
+.zen-search-box {
+  max-width: 500px;
+  margin: 0 auto 40px;
+  position: relative;
+}
+
+.zen-search-box input {
+  width: 100%;
+  padding: 13px 45px 13px 15px;
+  border: 1px solid #d8b8c3;
+  border-radius: 25px;
+  outline: none;
+  font-size: 16px;
+}
+
+.zen-search-box input:focus {
+  border-color: #713c50;
+  box-shadow: 0 0 5px #d8b8c3;
+}
+
+.zen-search-box span {
+  position: absolute;
+  right: 18px;
+  top: 8px;
+  font-size: 25px;
+  color: #713c50;
+}
+
+/* Product Grid */
+.zen-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.zen-product-card {
+  background-color: white;
+  padding: 28px 18px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  border: 1px solid #f0e2e7;
+}
+
+.zen-product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 7px 18px rgba(113, 60, 80, 0.18);
+}
+
+.zen-product-icon {
+  font-size: 40px;
+  color: #a36b7f;
+  margin-bottom: 12px;
+}
+
+.zen-product-card h3 {
+  color: #713c50;
+  font-size: 19px;
+  min-height: 45px;
+}
+
+.zen-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #555;
+  margin: 15px 0;
+}
+
+.zen-add-btn,
+.zen-checkout-btn {
+  background-color: #713c50;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.zen-add-btn:hover,
+.zen-checkout-btn:hover {
+  background-color: #a36b7f;
+}
+
+.zen-no-products {
+  text-align: center;
+  grid-column: 1 / -1;
+  font-size: 18px;
+}
+
+/* Cart Section */
+.zen-cart-section {
+  background-color: #f8edf1;
+  padding: 45px 6%;
+  scroll-margin-top: 20px;
+}
+
+.zen-cart-section h2,
+.zen-checkout-section h2 {
+  text-align: center;
+  color: #713c50;
+  margin-bottom: 30px;
+}
+
+.zen-empty-cart {
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+}
+
+.zen-cart-items {
+  max-width: 900px;
+  margin: auto;
+}
+
+.zen-cart-item {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.zen-cart-details h3 {
+  color: #713c50;
+  margin-bottom: 8px;
+}
+
+.zen-cart-details p {
+  margin: 5px 0;
+}
+
+.zen-quantity {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.zen-quantity button {
+  background-color: #713c50;
+  color: white;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.zen-quantity span {
+  font-weight: bold;
+}
+
+.zen-remove-btn {
+  background-color: #a94458;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.zen-cart-total {
+  max-width: 900px;
+  margin: 25px auto 0;
+  text-align: right;
+}
+
+.zen-cart-total h3 {
+  color: #713c50;
+  margin-bottom: 20px;
+}
+
+/* Shipping and Payment */
+.zen-checkout-section {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 35px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+  scroll-margin-top: 20px;
+}
+
+.zen-checkout-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.zen-checkout-section input:not([type="radio"]),
+.zen-checkout-section textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d8b8c3;
+  border-radius: 7px;
+  outline: none;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.zen-checkout-section input:focus,
+.zen-checkout-section textarea:focus {
+  border-color: #713c50;
+}
+
+.zen-checkout-section textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.zen-order-summary {
+  background-color: #f8edf1;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.zen-order-summary h3 {
+  color: #713c50;
+}
+
+.zen-payment-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background-color: #fff8fa;
+  border: 1px solid #ead6de;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.zen-payment-option input {
+  accent-color: #713c50;
+}
+
+.zen-demo-note {
+  color: #777;
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+/* Success Section */
+.zen-success-section {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 45px 25px;
+  background-color: #fff;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+  scroll-margin-top: 20px;
+}
+
+.zen-success-icon {
+  background-color: #713c50;
+  color: white;
+  width: 65px;
+  height: 65px;
+  line-height: 65px;
+  border-radius: 50%;
+  font-size: 35px;
+  margin: 0 auto 20px;
+}
+
+.zen-success-section h2 {
+  color: #713c50;
+}
+
+.zen-success-section p {
+  color: #555;
+  margin: 12px 0;
+}
+
+/* Footer */
+.zen-footer {
+  background-color: #713c50;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.zen-footer h2 {
+  margin-bottom: 12px;
+}
+
+.zen-footer p {
+  margin: 8px 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .zen-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .zen-navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .zen-nav-links {
+    gap: 18px;
+  }
+
+  .zen-product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .zen-heading h1 {
+    font-size: 30px;
+  }
+
+  .zen-cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .zen-checkout-section {
+    margin: 30px 15px;
+    padding: 22px;
+  }
+}

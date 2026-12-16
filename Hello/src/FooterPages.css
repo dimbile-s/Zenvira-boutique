@@ -1,0 +1,33 @@
+
+.footer-info-page {
+  background-color: #fff0fa;
+  min-height: 80vh;
+  padding: 50px 8%;
+  font-family: Arial, sans-serif;
+  color: #444;
+}
+
+.footer-info-page h1 {
+  color: rgb(108, 3, 101);
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.footer-info-page h3 {
+  color: rgb(108, 3, 101);
+  font-weight: bold;
+  margin-top: 25px;
+  margin-bottom: 12px;
+}
+
+.footer-info-page p,
+.footer-info-page li {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.footer-info-page ul {
+  padding-left: 25px;
+}

@@ -1,0 +1,170 @@
+
+.aari-class-page {
+  width: 100%;
+  background-color: #fff0fa;
+  padding: 40px 6%;
+  font-family: Arial, sans-serif;
+}
+
+/* INTRO SECTION */
+
+.aari-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* LEFT CONTENT */
+
+.aari-intro-content {
+  flex: 1;
+}
+
+.aari-intro-content h1 {
+  color: #6C0365;
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.aari-intro-content p {
+  font-size: 18px;
+  color: #444;
+  line-height: 1.7;
+}
+
+.aari-intro-content h3 {
+  color: #6C0365;
+  margin-top: 30px;
+  font-weight: bold;
+}
+
+.aari-intro-content ul {
+  padding-left: 25px;
+  margin-top: 15px;
+}
+
+.aari-intro-content li {
+  font-size: 17px;
+  margin-bottom: 12px;
+  color: #444;
+}
+
+/* RIGHT IMAGE */
+
+.aari-intro-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.aari-intro-image img {
+  width: 100%;
+  max-width: 480px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+/* JOIN SECTION */
+
+.join-aari-class {
+  text-align: center;
+  margin-top: 55px;
+  padding: 35px 20px;
+  background-color: white;
+  border-radius: 15px;
+}
+
+.join-aari-class h2 {
+  color: #6C0365;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.join-aari-class p {
+  color: #555;
+  font-size: 17px;
+  margin-top: 15px;
+}
+
+.join-aari-class h4 {
+  color: #6C0365;
+  margin: 20px 0;
+}
+
+.join-aari-class button {
+  background-color: #6C0365;
+  color: white;
+  border: none;
+  padding: 12px 40px;
+  border-radius: 7px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.join-aari-class button:hover {
+  background-color: #92068a;
+}
+
+/* FLOATING WHATSAPP */
+
+.aari-whatsapp {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 58px;
+  height: 58px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  text-decoration: none;
+  z-index: 1000;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.aari-whatsapp:hover {
+  background-color: #1da851;
+  color: white;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .aari-intro {
+    flex-direction: column;
+  }
+
+  .aari-intro-image img {
+    height: 280px;
+  }
+
+  .aari-intro-content h1 {
+    font-size: 32px;
+  }
+
+}
+
+/* AARI IMAGE ZOOM ANIMATION */
+
+.aari-intro-image {
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.aari-intro-image img {
+  display: block;
+  width: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.aari-intro-image:hover img {
+  transform: scale(1.12);
+}

@@ -1,0 +1,187 @@
+
+/* MAIN PRODUCT AREA */
+
+.zen-product-area {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* PRODUCT SECTION */
+
+.zen-products {
+  padding: 40px 0;
+  background-color: #fff0fa;
+}
+
+.zen-products h1 {
+  color: #6C0365;
+  font-size: 38px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.zen-products p {
+  color: #555;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+/* CATEGORY GRID SPACING */
+
+.zen-products .container {
+  max-width: 1200px;
+}
+
+.zen-products .row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* PRODUCT CARD */
+
+.zen-product-card {
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 3px solid transparent;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+}
+
+.zen-product-card:hover {
+  transform: translateY(-6px);
+  border: 3px solid #c77ac0;
+  box-shadow:
+    0 0 12px rgba(190, 100, 180, 0.55),
+    0 0 25px rgba(157, 87, 145, 0.45),
+    0 8px 25px rgba(157, 87, 145, 0.35);
+}
+
+/* PRODUCT IMAGE */
+
+.zen-product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+/* PRODUCT INFORMATION */
+
+.zen-product-info {
+  padding: 12px 10px 15px;
+  text-align: center;
+}
+
+.zen-product-info h3 {
+  color: #6C0365;
+  font-size: 21px;
+  font-weight: bold;
+  margin: 0 0 4px 0;
+}
+
+.zen-product-info h5 {
+  color: #222;
+  font-size: 17px;
+  font-weight: bold;
+  margin: 0 0 12px 0;
+}
+
+/* ORDER BUTTON */
+
+.zen-product-info button {
+  background-color: #6C0365;
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.zen-product-info button:hover {
+  background-color: #85077C;
+}
+
+.zen-product-info button i {
+  font-size: 20px;
+}
+
+/* CATEGORY CARD */
+
+.category-card {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+}
+
+.category-card .zen-product-info {
+  padding: 15px 10px;
+}
+
+.category-card .zen-product-info h3 {
+  margin: 0;
+}
+
+/* TABLET VIEW */
+
+@media (max-width: 768px) {
+  .zen-products h1 {
+    font-size: 30px;
+  }
+
+  .zen-product-card img {
+    height: 180px;
+  }
+
+  .zen-product-info h3 {
+    font-size: 18px;
+  }
+}
+
+/* MOBILE VIEW */
+
+@media (max-width: 480px) {
+  .zen-products {
+    padding: 25px 0;
+  }
+
+  .zen-products h1 {
+    font-size: 26px;
+  }
+
+  .zen-products p {
+    font-size: 14px;
+  }
+
+  .zen-product-card img {
+    height: 160px;
+  }
+
+  .zen-product-info {
+    padding: 10px 8px;
+  }
+
+  .zen-product-info h3 {
+    font-size: 16px;
+  }
+
+  .zen-product-info h5 {
+    font-size: 15px;
+  }
+
+  .zen-product-info button {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
