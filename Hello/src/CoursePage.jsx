@@ -3,10 +3,9 @@ import React from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import "./CoursePage.css";
 
-import tailorImage from "./assets/tailor.jpg";
-import threadImage from "./assets/thread.jpg";
-import fashionImage from "./assets/fashion.jpg";
-
+import tailorImage from "./assets/Tailor.jpg";
+import threadImage from "./assets/Thread.jpg";
+import fashionImage from "./assets/Fashion.jpg";
 function CoursePage() {
 
   const { courseName } = useParams();
