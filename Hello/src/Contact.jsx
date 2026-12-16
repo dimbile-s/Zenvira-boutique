@@ -49,17 +49,17 @@ function Contact() {
           <div className="col-lg-2 col-md-4">
             <h3>Zenvira Boutique</h3>
 
-            <a href="/#about" className="footer-link">About us</a>
-            <a href="/#product" className="footer-link">Categories</a>
-            <a href="/#home" className="footer-link">My Account</a>
+            <Link to="/#about" className="footer-link">About us</Link>
+            <Link to="/#product" className="footer-link">Categories</Link>
+            <Link to="/#home" className="footer-link">My Account</Link>
           </div>
 
           {/* QUICK LINKS */}
           <div className="col-lg-2 col-md-4">
             <h4>Quick Links</h4>
 
-            <a href="/#home" className="footer-link">Home</a>
-            <a href="/#contact" className="footer-link">Contact</a>
+            <Link to="/#home" className="footer-link">Home</Link>
+            <Link to="/#contact" className="footer-link">Contact</Link>
 
             <Link to="/privacy-policy" className="footer-link">
               Privacy Policy

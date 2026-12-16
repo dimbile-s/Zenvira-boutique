@@ -1,11 +1,12 @@
 
 import React from "react";
+import zenviraImage from "./assets/Zenvira.jpg";
 
 function Home() {
   return (
     <div className="banner">
 
-      <img src="src/assets/Zenvira.jpg" alt="Zenvira" />
+      <img src={zenviraImage} alt="Zenvira" />
 
       <div className="banner-content">
 

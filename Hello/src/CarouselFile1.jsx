@@ -2,6 +2,9 @@ import React from 'react'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import 'bootstrap/dist/js/bootstrap.bundle.min.js'
 import './CarouselFile1.css'
+import drapImage from './assets/drap.jpg'
+import nailImage from './assets/nail.jpg'
+import designImage from './assets/Design.jpg'
 
 function CarouselFile1() {
   return (
@@ -42,29 +45,17 @@ function CarouselFile1() {
 
         {/* Slide 0 */}
         <div className="carousel-item active">
-          <img
-  src="/src/assets/drap.jpg"
-  className="d-block w-100"
-  alt="drap"
-/>
+          <img src={drapImage} className="d-block w-100" alt="drap" />
         </div>
 
         {/* Slide 1 */}
         <div className="carousel-item">
-         <img
-  src="/src/assets/nail.jpg"
-  className="d-block w-100"
-  alt="nail"
-/>
+          <img src={nailImage} className="d-block w-100" alt="nail" />
         </div>
 
         {/* Slide 2 */}
         <div className="carousel-item">
-          <img
-  src="/src/assets/Design.jpg"
-  className="d-block w-100"
-  alt="Design"
-/>
+          <img src={designImage} className="d-block w-100" alt="Design" />
         </div>
 
       </div>
